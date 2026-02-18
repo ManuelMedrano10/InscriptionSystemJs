@@ -1,0 +1,9 @@
+.input-error{
+    border-color: #fc1e1e;
+    border-width: small;
+}
+
+.input-success{
+    border-color: #59e347;
+    border-width: small;
+}
